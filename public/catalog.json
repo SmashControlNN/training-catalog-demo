@@ -1,0 +1,382 @@
+{
+  "format": "training-catalog",
+  "version": 1,
+  "exportedAt": "2026-12-14T12:01:11.047Z",
+  "projects": [
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "title": "Мотивация сотрудников",
+      "type": "Вебинар",
+      "group": "Управление людьми",
+      "participantDescription": "Как видеть потребности команды, поддерживать вовлечённость и создавать среду для развития.",
+      "methodologistDescription": "",
+      "goals": "",
+      "audience": "HR и руководители",
+      "duration": "90 минут",
+      "projectManager": null,
+      "leadMethodologist": null,
+      "status": "published",
+      "createdAt": "2026-12-13T14:29:54.851Z",
+      "updatedAt": "2026-12-14T11:00:28.605Z",
+      "topics": [
+        {
+          "id": "37f6d590-083c-47c6-a619-d6fc56724ef2",
+          "title": "Мотивация сотрудников",
+          "group": "Управление людьми",
+          "keywords": [
+            "мотивация",
+            "вовлечённость",
+            "признание"
+          ]
+        }
+      ],
+      "trainers": [
+        {
+          "id": "99cafa81-61c8-41d4-afed-b4b1c8c0c3b9",
+          "name": "Грачева Елена",
+          "role": "author"
+        },
+        {
+          "id": "7b715500-9b9b-4bd9-af98-9fab7fc239ee",
+          "name": "Новый автор",
+          "role": "author"
+        }
+      ],
+      "materials": [
+        {
+          "id": "30af6835-29bc-4df6-93ec-d5cc2aeb8558",
+          "title": "Тестовая презентация",
+          "type": "Презентация",
+          "description": "Тестовое описание презентации",
+          "url": "",
+          "notes": "Заметки к тестовой презентации",
+          "status": "active",
+          "authors": [
+            "Грачева Елена",
+            "Новый автор"
+          ],
+          "topics": [
+            "Постановка задач"
+          ],
+          "topicIds": [
+            "b5418e91-5d1e-471b-8997-1e0d39b1e36f"
+          ],
+          "trainerIds": [
+            "99cafa81-61c8-41d4-afed-b4b1c8c0c3b9",
+            "7b715500-9b9b-4bd9-af98-9fab7fc239ee"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "title": "Обратная связь подчинённому",
+      "type": "Тренинг",
+      "group": "Коммуникации",
+      "participantDescription": "Практический тренинг о том, как давать развивающую обратную связь и поддерживать результативный диалог.",
+      "methodologistDescription": "",
+      "goals": "",
+      "audience": "Руководители и тимлиды",
+      "duration": "2 дня",
+      "projectManager": null,
+      "leadMethodologist": null,
+      "status": "published",
+      "createdAt": "2026-12-13T14:29:54.851Z",
+      "updatedAt": "2026-12-13T14:29:54.851Z",
+      "topics": [
+        {
+          "id": "3a2c6ead-99cd-4649-9e2c-3255100589ff",
+          "title": "Обратная связь подчинённому",
+          "group": "Коммуникации",
+          "keywords": [
+            "обратная связь",
+            "фидбек",
+            "развивающая беседа"
+          ]
+        }
+      ],
+      "trainers": [
+        {
+          "id": "27258826-e218-4660-9211-f492191cb4b8",
+          "name": "Иванова Елена",
+          "role": "author"
+        }
+      ],
+      "materials": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "title": "Постановка задач",
+      "type": "Мастер-класс",
+      "group": "Управление людьми",
+      "participantDescription": "Инструменты постановки задач, синхронизации ожиданий и контроля исполнения без микроменеджмента.",
+      "methodologistDescription": "",
+      "goals": "",
+      "audience": "Руководители команд",
+      "duration": "4 часа",
+      "projectManager": null,
+      "leadMethodologist": null,
+      "status": "published",
+      "createdAt": "2026-12-13T14:29:54.851Z",
+      "updatedAt": "2026-12-13T14:29:54.851Z",
+      "topics": [
+        {
+          "id": "b5418e91-5d1e-471b-8997-1e0d39b1e36f",
+          "title": "Постановка задач",
+          "group": "Управление людьми",
+          "keywords": [
+            "задачи",
+            "делегирование",
+            "ожидаемый результат"
+          ]
+        }
+      ],
+      "trainers": [
+        {
+          "id": "8e2a776b-09a3-4bbc-bc9c-f5e6d9810396",
+          "name": "Кузин Павел",
+          "role": "author"
+        }
+      ],
+      "materials": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "title": "Работа с сопротивлением",
+      "type": "Воркшоп",
+      "group": "Изменения",
+      "participantDescription": "Разбираем причины сопротивления и тренируем инструменты безопасного внедрения изменений.",
+      "methodologistDescription": "",
+      "goals": "",
+      "audience": "Команды изменений",
+      "duration": "3 часа",
+      "projectManager": null,
+      "leadMethodologist": null,
+      "status": "published",
+      "createdAt": "2026-12-13T14:29:54.851Z",
+      "updatedAt": "2026-12-13T14:29:54.851Z",
+      "topics": [
+        {
+          "id": "223fe9bd-e385-4dd9-86ee-fd6e7fba5a2b",
+          "title": "Работа с сопротивлением",
+          "group": "Изменения",
+          "keywords": [
+            "сопротивление",
+            "адаптация",
+            "внедрение"
+          ]
+        }
+      ],
+      "trainers": [
+        {
+          "id": "99cafa81-61c8-41d4-afed-b4b1c8c0c3b9",
+          "name": "Грачева Елена",
+          "role": "author"
+        }
+      ],
+      "materials": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "title": "Стратегические приоритеты",
+      "type": "Тренинг",
+      "group": "Стратегия",
+      "participantDescription": "Помогаем команде договориться о целях, фокусе и критериях успеха на ближайший цикл.",
+      "methodologistDescription": "",
+      "goals": "",
+      "audience": "Топ-менеджеры",
+      "duration": "1 день",
+      "projectManager": null,
+      "leadMethodologist": null,
+      "status": "published",
+      "createdAt": "2026-12-13T14:29:54.851Z",
+      "updatedAt": "2026-12-13T14:29:54.851Z",
+      "topics": [
+        {
+          "id": "b5418e91-5d1e-471b-8997-1e0d39b1e36f",
+          "title": "Постановка задач",
+          "group": "Управление людьми",
+          "keywords": [
+            "задачи",
+            "делегирование",
+            "ожидаемый результат"
+          ]
+        }
+      ],
+      "trainers": [
+        {
+          "id": "8e2a776b-09a3-4bbc-bc9c-f5e6d9810396",
+          "name": "Кузин Павел",
+          "role": "author"
+        }
+      ],
+      "materials": []
+    },
+    {
+      "id": "9f4be07a-5420-4bf8-b8ff-8f1b2106ae09",
+      "title": "Тест каталога",
+      "type": "Мастер-класс",
+      "group": "Управление людьми",
+      "participantDescription": "Проверка API каталога",
+      "methodologistDescription": "",
+      "goals": "",
+      "audience": "Команда обучения",
+      "duration": "По договорённости",
+      "projectManager": null,
+      "leadMethodologist": null,
+      "status": "draft",
+      "createdAt": "2026-12-13T15:52:53.865Z",
+      "updatedAt": "2026-12-13T15:52:53.865Z",
+      "topics": [],
+      "trainers": [
+        {
+          "id": "7b715500-9b9b-4bd9-af98-9fab7fc239ee",
+          "name": "Новый автор",
+          "role": "author"
+        }
+      ],
+      "materials": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "title": "Управленческие коммуникации",
+      "type": "Стратегическая сессия",
+      "group": "Лидерство",
+      "participantDescription": "Сессия для руководителей о ясном диалоге, влиянии и принятии решений в команде.",
+      "methodologistDescription": "",
+      "goals": "",
+      "audience": "Руководители",
+      "duration": "1 день",
+      "projectManager": null,
+      "leadMethodologist": null,
+      "status": "published",
+      "createdAt": "2026-12-13T14:29:54.851Z",
+      "updatedAt": "2026-12-13T14:29:54.851Z",
+      "topics": [
+        {
+          "id": "89137561-2195-4a5d-ab39-a34a9b796a4f",
+          "title": "Управленческие коммуникации",
+          "group": "Лидерство",
+          "keywords": [
+            "диалог",
+            "влияние",
+            "ясность"
+          ]
+        }
+      ],
+      "trainers": [
+        {
+          "id": "27258826-e218-4660-9211-f492191cb4b8",
+          "name": "Иванова Елена",
+          "role": "author"
+        },
+        {
+          "id": "8e2a776b-09a3-4bbc-bc9c-f5e6d9810396",
+          "name": "Кузин Павел",
+          "role": "author"
+        }
+      ],
+      "materials": []
+    }
+  ],
+  "topics": [
+    {
+      "id": "37f6d590-083c-47c6-a619-d6fc56724ef2",
+      "title": "Мотивация сотрудников",
+      "group": "Управление людьми",
+      "keywords": [
+        "мотивация",
+        "вовлечённость",
+        "признание"
+      ],
+      "projects": 1,
+      "materials": 0
+    },
+    {
+      "id": "3a2c6ead-99cd-4649-9e2c-3255100589ff",
+      "title": "Обратная связь подчинённому",
+      "group": "Коммуникации",
+      "keywords": [
+        "обратная связь",
+        "фидбек",
+        "развивающая беседа"
+      ],
+      "projects": 1,
+      "materials": 0
+    },
+    {
+      "id": "b5418e91-5d1e-471b-8997-1e0d39b1e36f",
+      "title": "Постановка задач",
+      "group": "Управление людьми",
+      "keywords": [
+        "задачи",
+        "делегирование",
+        "ожидаемый результат"
+      ],
+      "projects": 2,
+      "materials": 1
+    },
+    {
+      "id": "223fe9bd-e385-4dd9-86ee-fd6e7fba5a2b",
+      "title": "Работа с сопротивлением",
+      "group": "Изменения",
+      "keywords": [
+        "сопротивление",
+        "адаптация",
+        "внедрение"
+      ],
+      "projects": 1,
+      "materials": 0
+    },
+    {
+      "id": "36f7d65d-d202-45d0-85e9-35cfb2487002",
+      "title": "Тест Добавления темы через API",
+      "group": "Клиентский сервис",
+      "keywords": [
+        "Слово",
+        "Контур",
+        "маршрут"
+      ],
+      "projects": 0,
+      "materials": 0
+    },
+    {
+      "id": "89137561-2195-4a5d-ab39-a34a9b796a4f",
+      "title": "Управленческие коммуникации",
+      "group": "Лидерство",
+      "keywords": [
+        "диалог",
+        "влияние",
+        "ясность"
+      ],
+      "projects": 1,
+      "materials": 0
+    }
+  ],
+  "trainers": [
+    {
+      "id": "99cafa81-61c8-41d4-afed-b4b1c8c0c3b9",
+      "name": "Грачева Елена",
+      "projects": 2,
+      "materials": 1
+    },
+    {
+      "id": "27258826-e218-4660-9211-f492191cb4b8",
+      "name": "Иванова Елена",
+      "projects": 2,
+      "materials": 0
+    },
+    {
+      "id": "8e2a776b-09a3-4bbc-bc9c-f5e6d9810396",
+      "name": "Кузин Павел",
+      "projects": 3,
+      "materials": 0
+    },
+    {
+      "id": "7b715500-9b9b-4bd9-af98-9fab7fc239ee",
+      "name": "Новый автор",
+      "projects": 2,
+      "materials": 1
+    }
+  ]
+}

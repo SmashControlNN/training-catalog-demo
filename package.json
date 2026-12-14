@@ -1,0 +1,34 @@
+{
+  "name": "training-catalog-demo",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:api": "node server/index.mjs",
+    "dev:web": "vite",
+    "db:check": "node server/check-db.mjs",
+    "db:migrate": "node server/migrate.mjs",
+    "db:seed": "node server/seed.mjs",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "start": "node server/index.mjs"
+  },
+  "dependencies": {
+    "@vicons/ionicons5": "^0.13.0",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "naive-ui": "^2.41.0",
+    "pg": "^8.16.3",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "@vitejs/plugin-vue": "^5.2.3",
+    "concurrently": "^10.1.0",
+    "prettier": "^3.10.2",
+    "typescript": "^5.7.3",
+    "vite": "^6.0.7",
+    "vue-tsc": "^2.2.0"
+  }
+}

@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb">
+  <meta name="description" content="Локальный каталог обучающих проектов и материалов">
+  <title>Каталог обучающих проектов</title>
+  <script type="module" src="/src/main.ts"></script>
+</head>
+<body>
+  <div id="app"></div>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#catalog" aria-label="Каталог обучающих проектов">
+        <span class="brand-mark" aria-hidden="true">К</span>
+        <span class="brand-copy">
+          <strong>Каталог обучения</strong>
+          <small>База проектов и материалов</small>
+        </span>
+      </a>
+      <div class="topbar-meta">
+        <span class="offline-indicator"><span></span> Локальная версия</span>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <section class="page-heading">
+        <div>
+          <p class="eyebrow">ТРЕНЕРСКИЙ УНИВЕРСАМ</p>
+          <h1>Обучающие проекты</h1>
+          <p class="page-subtitle">Единое пространство для поиска программ, методик и рабочих материалов.</p>
+        </div>
+        <div class="heading-actions">
+          <button class="button button-primary" id="addProjectBtn" type="button">
+            <span class="button-icon" aria-hidden="true">+</span> Добавить проект
+          </button>
+        </div>
+      </section>
+
+      <nav class="main-tabs" aria-label="Основная навигация">
+        <button class="nav-tab is-active" type="button" data-screen="catalog" aria-current="page">
+          <span class="nav-tab-icon" aria-hidden="true">▦</span> Каталог проектов
+        </button>
+        <button class="nav-tab" type="button" data-screen="topics">
+          <span class="nav-tab-icon" aria-hidden="true">◇</span> Темы
+          <span class="tab-count" id="topicsTabCount">0</span>
+        </button>
+        <button class="nav-tab" type="button" data-screen="trainers">
+          <span class="nav-tab-icon" aria-hidden="true">♙</span> Тренеры
+          <span class="tab-count" id="trainersTabCount">0</span>
+        </button>
+      </nav>
+
+      <section class="screen is-active" id="catalogScreen" aria-labelledby="catalogTitle">
+        <div class="toolbar-card">
+          <div class="search-wrap">
+            <label class="sr-only" for="searchInput">Поиск по проектам и материалам</label>
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input id="searchInput" type="search" placeholder="Поиск по названию, теме, материалу или описанию..." autocomplete="off">
+            <kbd>Поиск</kbd>
+          </div>
+          <div class="filter-row">
+            <label class="filter-control">
+              <span>Тип проекта</span>
+              <select id="typeFilter">
+                <option value="">Все типы</option>
+              </select>
+            </label>
+            <label class="filter-control">
+              <span>Тематическая группа</span>
+              <select id="groupFilter">
+                <option value="">Все группы</option>
+              </select>
+            </label>
+            <button class="button button-quiet reset-filters" id="resetFiltersBtn" type="button">Сбросить фильтры</button>
+          </div>
+        </div>
+
+        <div class="catalog-summary">
+          <div>
+            <h2 id="catalogTitle">Все проекты</h2>
+            <p id="resultsCaption">Подборка обучающих решений и практических инструментов</p>
+          </div>
+          <span class="result-count" id="projectCount">0 проектов</span>
+        </div>
+
+        <div class="project-grid" id="projectGrid" aria-live="polite"></div>
+        <div class="empty-state hidden" id="emptyState">
+          <div class="empty-illustration" aria-hidden="true">⌕</div>
+          <h3>Ничего не найдено</h3>
+          <p>По вашему запросу ничего не найдено. Попробуйте изменить формулировку или сбросить фильтры.</p>
+          <button class="button button-secondary" id="emptyResetBtn" type="button">Сбросить фильтры</button>
+        </div>
+
+        <section class="material-search-section hidden" id="materialSearchSection" aria-labelledby="materialSearchTitle">
+          <div class="section-heading compact-heading">
+            <div>
+              <p class="eyebrow">ПОИСК ПО БИБЛИОТЕКЕ</p>
+              <h2 id="materialSearchTitle">Найденные материалы</h2>
+            </div>
+            <span class="result-count" id="materialCount">0 материалов</span>
+          </div>
+          <div class="material-results" id="materialResults"></div>
+        </section>
+
+        <div class="data-tools">
+          <div class="data-tools-copy">
+            <strong>Данные демонстрации</strong>
+            <span>Всё хранится в этом браузере и доступно без подключения к интернету.</span>
+          </div>
+          <div class="data-tool-actions">
+            <button class="button button-secondary" id="exportBtn" type="button"><span aria-hidden="true">↓</span> Экспорт данных</button>
+            <button class="button button-secondary" id="importBtn" type="button"><span aria-hidden="true">↑</span> Импорт данных</button>
+            <button class="button button-danger-quiet" id="resetDemoBtn" type="button">Сбросить демо-данные</button>
+            <input class="visually-hidden" id="importFileInput" type="file" accept=".json,application/json">
+          </div>
+        </div>
+      </section>
+
+      <section class="screen" id="topicsScreen" aria-labelledby="topicsTitle">
+        <div class="section-heading topics-heading">
+          <div>
+            <p class="eyebrow">ЕДИНЫЙ СПРАВОЧНИК</p>
+            <h2 id="topicsTitle">Темы и направления</h2>
+            <p class="page-subtitle">Темы связывают проекты и материалы, помогая находить знания по смыслу.</p>
+          </div>
+          <button class="button button-primary" id="addTopicBtn" type="button"><span class="button-icon" aria-hidden="true">+</span> Добавить тему</button>
+        </div>
+        <div class="topic-toolbar">
+          <div class="search-wrap topic-search">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <label class="sr-only" for="topicSearchInput">Поиск по темам</label>
+            <input id="topicSearchInput" type="search" placeholder="Найти тему или ключевое слово..." autocomplete="off">
+          </div>
+          <label class="filter-control topic-group-filter">
+            <span>Тематическая группа</span>
+            <select id="topicGroupFilter"><option value="">Все группы</option></select>
+          </label>
+        </div>
+        <div class="topic-list" id="topicList"></div>
+        <div class="empty-state hidden" id="topicEmptyState">
+          <div class="empty-illustration" aria-hidden="true">◇</div>
+          <h3>Темы не найдены</h3>
+          <p>Измените поисковый запрос или добавьте новую тему.</p>
+        </div>
+        <div class="topics-note">
+          <span class="note-icon" aria-hidden="true">i</span>
+          <span>Тему можно удалить только тогда, когда она не используется ни в одном проекте или материале.</span>
+        </div>
+      </section>
+
+      <section class="screen" id="trainersScreen" aria-labelledby="trainersTitle">
+        <div class="section-heading topics-heading">
+          <div>
+            <p class="eyebrow">ЕДИНЫЙ СПРАВОЧНИК</p>
+            <h2 id="trainersTitle">Тренеры</h2>
+            <p class="page-subtitle">Тренеры из этого списка доступны как авторы проектов и материалов.</p>
+          </div>
+          <button class="button button-primary" id="addTrainerBtn" type="button"><span class="button-icon" aria-hidden="true">+</span> Добавить тренера</button>
+        </div>
+        <div class="topic-toolbar">
+          <div class="search-wrap topic-search">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <label class="sr-only" for="trainerSearchInput">Поиск по тренерам</label>
+            <input id="trainerSearchInput" type="search" placeholder="Найти тренера..." autocomplete="off">
+          </div>
+        </div>
+        <div class="trainer-list" id="trainerList"></div>
+        <div class="empty-state hidden" id="trainerEmptyState">
+          <div class="empty-illustration" aria-hidden="true">♙</div>
+          <h3>Тренеры не найдены</h3>
+          <p>Измените поисковый запрос или добавьте нового тренера.</p>
+        </div>
+        <div class="topics-note">
+          <span class="note-icon" aria-hidden="true">i</span>
+          <span>Тренера нельзя удалить, пока он указан автором проекта или материала.</span>
+        </div>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <span>Каталог обучающих проектов</span>
+      <span>Демонстрационная версия · данные на устройстве</span>
+    </footer>
+  </div>
+
+  <div class="modal-backdrop hidden" id="modalBackdrop">
+    <section class="modal-panel" id="modalPanel" role="dialog" aria-modal="true" aria-labelledby="modalTitle" tabindex="-1">
+      <div class="modal-content" id="modalContent"></div>
+    </section>
+  </div>
+
+  <div class="toast-region" id="toastRegion" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
