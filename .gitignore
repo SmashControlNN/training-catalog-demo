@@ -7,3 +7,4 @@ archive/
 .env
 .env.*
 !.env.example
+server/certs/
